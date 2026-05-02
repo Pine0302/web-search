@@ -1,0 +1,31 @@
+{
+  "name": "web-search-mcp-lite",
+  "version": "1.0.0",
+  "description": "A lightweight MCP server that proxies web search with dedup, truncation, and tool isolation",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "web-search-mcp-lite": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts"
+  },
+  "keywords": [
+    "mcp",
+    "web-search",
+    "lite"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.3"
+  }
+}

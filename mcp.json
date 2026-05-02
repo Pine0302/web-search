@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "web-search-mcp-lite": {
+      "command": "npx",
+      "args": ["tsx", "/home/ubuntu/workspace/websearch/web-search-mcp-lite/src/index.ts"],
+      "env": {
+        "SEARCH_PROVIDER": "duckduckgo"
+      }
+    }
+  }
+}
